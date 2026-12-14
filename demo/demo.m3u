@@ -51,6 +51,14 @@ https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=24
 https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=25
 #EXTINF:-1 tvg-id="ch26" tvg-name="Chill Beats" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo26.png" group-title="Music",Chill Beats
 https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=26
+#EXTINF:-1 tvg-id="ch27" tvg-name="Wave FM" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo27.png" group-title="Radio",Wave FM
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=27
+#EXTINF:-1 tvg-id="ch28" tvg-name="Smooth Jazz Radio" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo28.png" group-title="Radio",Smooth Jazz Radio
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=28
+#EXTINF:-1 tvg-id="ch29" tvg-name="City Talk Radio" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo29.png" group-title="Radio",City Talk Radio
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=29
+#EXTINF:-1 tvg-id="ch30" tvg-name="Classic Hits FM" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo30.png" group-title="Radio",Classic Hits FM
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=30
 #EXTINF:-1 tvg-name="The Silent Valley" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster0.jpg" group-title="Movies | Adventure",The Silent Valley (2015)
 https://drmoontr.github.io/tivixa-privacy/demo/movie.mp4?id=0
 #EXTINF:-1 tvg-name="Northern Lights Road" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster1.jpg" group-title="Movies | Drama",Northern Lights Road (2016)
