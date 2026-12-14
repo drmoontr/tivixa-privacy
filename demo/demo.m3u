@@ -1,0 +1,197 @@
+#EXTM3U url-tvg="https://drmoontr.github.io/tivixa-privacy/demo/epg.xml"
+#EXTINF:-1 tvg-id="ch1" tvg-name="Metro News 24" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo1.png" group-title="News",Metro News 24
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=1
+#EXTINF:-1 tvg-id="ch2" tvg-name="Global Report" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo2.png" group-title="News",Global Report
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=2
+#EXTINF:-1 tvg-id="ch3" tvg-name="City Today" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo3.png" group-title="News",City Today
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=3
+#EXTINF:-1 tvg-id="ch4" tvg-name="Daily Brief" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo4.png" group-title="News",Daily Brief
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=4
+#EXTINF:-1 tvg-id="ch5" tvg-name="World Desk" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo5.png" group-title="News",World Desk
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=5
+#EXTINF:-1 tvg-id="ch6" tvg-name="Arena Sports" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo6.png" group-title="Sports",Arena Sports
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=6
+#EXTINF:-1 tvg-id="ch7" tvg-name="Goal Zone" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo7.png" group-title="Sports",Goal Zone
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=7
+#EXTINF:-1 tvg-id="ch8" tvg-name="Racing Plus" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo8.png" group-title="Sports",Racing Plus
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=8
+#EXTINF:-1 tvg-id="ch9" tvg-name="Court Side" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo9.png" group-title="Sports",Court Side
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=9
+#EXTINF:-1 tvg-id="ch10" tvg-name="Extreme One" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo10.png" group-title="Sports",Extreme One
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=10
+#EXTINF:-1 tvg-id="ch11" tvg-name="Cinema Max" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo11.png" group-title="Movies",Cinema Max
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=11
+#EXTINF:-1 tvg-id="ch12" tvg-name="Classic Reel" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo12.png" group-title="Movies",Classic Reel
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=12
+#EXTINF:-1 tvg-id="ch13" tvg-name="Action House" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo13.png" group-title="Movies",Action House
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=13
+#EXTINF:-1 tvg-id="ch14" tvg-name="Drama Hall" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo14.png" group-title="Movies",Drama Hall
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=14
+#EXTINF:-1 tvg-id="ch15" tvg-name="Comedy Spot" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo15.png" group-title="Movies",Comedy Spot
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=15
+#EXTINF:-1 tvg-id="ch16" tvg-name="Toon Town" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo16.png" group-title="Kids",Toon Town
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=16
+#EXTINF:-1 tvg-id="ch17" tvg-name="Little Explorers" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo17.png" group-title="Kids",Little Explorers
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=17
+#EXTINF:-1 tvg-id="ch18" tvg-name="Fun Planet" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo18.png" group-title="Kids",Fun Planet
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=18
+#EXTINF:-1 tvg-id="ch19" tvg-name="Nature Wild" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo19.png" group-title="Documentary",Nature Wild
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=19
+#EXTINF:-1 tvg-id="ch20" tvg-name="History Lens" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo20.png" group-title="Documentary",History Lens
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=20
+#EXTINF:-1 tvg-id="ch21" tvg-name="Ocean Deep" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo21.png" group-title="Documentary",Ocean Deep
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=21
+#EXTINF:-1 tvg-id="ch22" tvg-name="Science Lab" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo22.png" group-title="Documentary",Science Lab
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=22
+#EXTINF:-1 tvg-id="ch23" tvg-name="Hit Radio TV" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo23.png" group-title="Music",Hit Radio TV
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=23
+#EXTINF:-1 tvg-id="ch24" tvg-name="Jazz Lounge" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo24.png" group-title="Music",Jazz Lounge
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=24
+#EXTINF:-1 tvg-id="ch25" tvg-name="Rock Arena" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo25.png" group-title="Music",Rock Arena
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=25
+#EXTINF:-1 tvg-id="ch26" tvg-name="Chill Beats" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/logo26.png" group-title="Music",Chill Beats
+https://drmoontr.github.io/tivixa-privacy/demo/live.ts?ch=26
+#EXTINF:-1 tvg-name="The Silent Valley" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster0.jpg" group-title="Movies | Adventure",The Silent Valley (2015)
+https://drmoontr.github.io/tivixa-privacy/demo/movie.mp4?id=0
+#EXTINF:-1 tvg-name="Northern Lights Road" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster1.jpg" group-title="Movies | Drama",Northern Lights Road (2016)
+https://drmoontr.github.io/tivixa-privacy/demo/movie.mp4?id=1
+#EXTINF:-1 tvg-name="Echoes of Tomorrow" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster2.jpg" group-title="Movies | Adventure",Echoes of Tomorrow (2017)
+https://drmoontr.github.io/tivixa-privacy/demo/movie.mp4?id=2
+#EXTINF:-1 tvg-name="The Last Harbor" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster3.jpg" group-title="Movies | Drama",The Last Harbor (2018)
+https://drmoontr.github.io/tivixa-privacy/demo/movie.mp4?id=3
+#EXTINF:-1 tvg-name="City of Glass" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster4.jpg" group-title="Movies | Adventure",City of Glass (2019)
+https://drmoontr.github.io/tivixa-privacy/demo/movie.mp4?id=4
+#EXTINF:-1 tvg-name="Midnight Express Line" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster5.jpg" group-title="Movies | Drama",Midnight Express Line (2020)
+https://drmoontr.github.io/tivixa-privacy/demo/movie.mp4?id=5
+#EXTINF:-1 tvg-name="Beyond the Ridge" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster6.jpg" group-title="Movies | Adventure",Beyond the Ridge (2021)
+https://drmoontr.github.io/tivixa-privacy/demo/movie.mp4?id=6
+#EXTINF:-1 tvg-name="Paper Kingdoms" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster7.jpg" group-title="Movies | Drama",Paper Kingdoms (2022)
+https://drmoontr.github.io/tivixa-privacy/demo/movie.mp4?id=7
+#EXTINF:-1 tvg-name="The Clockmaker" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster8.jpg" group-title="Movies | Adventure",The Clockmaker (2023)
+https://drmoontr.github.io/tivixa-privacy/demo/movie.mp4?id=8
+#EXTINF:-1 tvg-name="Summer in Lisbon" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster9.jpg" group-title="Movies | Drama",Summer in Lisbon (2024)
+https://drmoontr.github.io/tivixa-privacy/demo/movie.mp4?id=9
+#EXTINF:-1 tvg-name="Red Horizon" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster10.jpg" group-title="Movies | Adventure",Red Horizon (2015)
+https://drmoontr.github.io/tivixa-privacy/demo/movie.mp4?id=10
+#EXTINF:-1 tvg-name="The Quiet Engineer" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster11.jpg" group-title="Movies | Drama",The Quiet Engineer (2016)
+https://drmoontr.github.io/tivixa-privacy/demo/movie.mp4?id=11
+#EXTINF:-1 tvg-name="Harbor Point S01E01" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster50.jpg" group-title="Series",Harbor Point S01E01
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=0&e=11
+#EXTINF:-1 tvg-name="Harbor Point S01E02" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster50.jpg" group-title="Series",Harbor Point S01E02
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=0&e=12
+#EXTINF:-1 tvg-name="Harbor Point S01E03" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster50.jpg" group-title="Series",Harbor Point S01E03
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=0&e=13
+#EXTINF:-1 tvg-name="Harbor Point S01E04" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster50.jpg" group-title="Series",Harbor Point S01E04
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=0&e=14
+#EXTINF:-1 tvg-name="Harbor Point S01E05" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster50.jpg" group-title="Series",Harbor Point S01E05
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=0&e=15
+#EXTINF:-1 tvg-name="Harbor Point S01E06" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster50.jpg" group-title="Series",Harbor Point S01E06
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=0&e=16
+#EXTINF:-1 tvg-name="Harbor Point S02E01" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster50.jpg" group-title="Series",Harbor Point S02E01
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=0&e=21
+#EXTINF:-1 tvg-name="Harbor Point S02E02" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster50.jpg" group-title="Series",Harbor Point S02E02
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=0&e=22
+#EXTINF:-1 tvg-name="Harbor Point S02E03" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster50.jpg" group-title="Series",Harbor Point S02E03
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=0&e=23
+#EXTINF:-1 tvg-name="Harbor Point S02E04" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster50.jpg" group-title="Series",Harbor Point S02E04
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=0&e=24
+#EXTINF:-1 tvg-name="Harbor Point S02E05" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster50.jpg" group-title="Series",Harbor Point S02E05
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=0&e=25
+#EXTINF:-1 tvg-name="Harbor Point S02E06" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster50.jpg" group-title="Series",Harbor Point S02E06
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=0&e=26
+#EXTINF:-1 tvg-name="The Archive S01E01" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster51.jpg" group-title="Series",The Archive S01E01
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=1&e=11
+#EXTINF:-1 tvg-name="The Archive S01E02" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster51.jpg" group-title="Series",The Archive S01E02
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=1&e=12
+#EXTINF:-1 tvg-name="The Archive S01E03" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster51.jpg" group-title="Series",The Archive S01E03
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=1&e=13
+#EXTINF:-1 tvg-name="The Archive S01E04" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster51.jpg" group-title="Series",The Archive S01E04
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=1&e=14
+#EXTINF:-1 tvg-name="The Archive S01E05" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster51.jpg" group-title="Series",The Archive S01E05
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=1&e=15
+#EXTINF:-1 tvg-name="The Archive S01E06" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster51.jpg" group-title="Series",The Archive S01E06
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=1&e=16
+#EXTINF:-1 tvg-name="The Archive S02E01" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster51.jpg" group-title="Series",The Archive S02E01
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=1&e=21
+#EXTINF:-1 tvg-name="The Archive S02E02" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster51.jpg" group-title="Series",The Archive S02E02
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=1&e=22
+#EXTINF:-1 tvg-name="The Archive S02E03" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster51.jpg" group-title="Series",The Archive S02E03
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=1&e=23
+#EXTINF:-1 tvg-name="The Archive S02E04" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster51.jpg" group-title="Series",The Archive S02E04
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=1&e=24
+#EXTINF:-1 tvg-name="The Archive S02E05" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster51.jpg" group-title="Series",The Archive S02E05
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=1&e=25
+#EXTINF:-1 tvg-name="The Archive S02E06" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster51.jpg" group-title="Series",The Archive S02E06
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=1&e=26
+#EXTINF:-1 tvg-name="Mountain Rescue S01E01" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster52.jpg" group-title="Series",Mountain Rescue S01E01
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=2&e=11
+#EXTINF:-1 tvg-name="Mountain Rescue S01E02" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster52.jpg" group-title="Series",Mountain Rescue S01E02
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=2&e=12
+#EXTINF:-1 tvg-name="Mountain Rescue S01E03" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster52.jpg" group-title="Series",Mountain Rescue S01E03
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=2&e=13
+#EXTINF:-1 tvg-name="Mountain Rescue S01E04" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster52.jpg" group-title="Series",Mountain Rescue S01E04
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=2&e=14
+#EXTINF:-1 tvg-name="Mountain Rescue S01E05" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster52.jpg" group-title="Series",Mountain Rescue S01E05
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=2&e=15
+#EXTINF:-1 tvg-name="Mountain Rescue S01E06" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster52.jpg" group-title="Series",Mountain Rescue S01E06
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=2&e=16
+#EXTINF:-1 tvg-name="Mountain Rescue S02E01" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster52.jpg" group-title="Series",Mountain Rescue S02E01
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=2&e=21
+#EXTINF:-1 tvg-name="Mountain Rescue S02E02" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster52.jpg" group-title="Series",Mountain Rescue S02E02
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=2&e=22
+#EXTINF:-1 tvg-name="Mountain Rescue S02E03" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster52.jpg" group-title="Series",Mountain Rescue S02E03
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=2&e=23
+#EXTINF:-1 tvg-name="Mountain Rescue S02E04" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster52.jpg" group-title="Series",Mountain Rescue S02E04
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=2&e=24
+#EXTINF:-1 tvg-name="Mountain Rescue S02E05" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster52.jpg" group-title="Series",Mountain Rescue S02E05
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=2&e=25
+#EXTINF:-1 tvg-name="Mountain Rescue S02E06" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster52.jpg" group-title="Series",Mountain Rescue S02E06
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=2&e=26
+#EXTINF:-1 tvg-name="Second Chances S01E01" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster53.jpg" group-title="Series",Second Chances S01E01
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=3&e=11
+#EXTINF:-1 tvg-name="Second Chances S01E02" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster53.jpg" group-title="Series",Second Chances S01E02
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=3&e=12
+#EXTINF:-1 tvg-name="Second Chances S01E03" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster53.jpg" group-title="Series",Second Chances S01E03
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=3&e=13
+#EXTINF:-1 tvg-name="Second Chances S01E04" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster53.jpg" group-title="Series",Second Chances S01E04
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=3&e=14
+#EXTINF:-1 tvg-name="Second Chances S01E05" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster53.jpg" group-title="Series",Second Chances S01E05
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=3&e=15
+#EXTINF:-1 tvg-name="Second Chances S01E06" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster53.jpg" group-title="Series",Second Chances S01E06
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=3&e=16
+#EXTINF:-1 tvg-name="Second Chances S02E01" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster53.jpg" group-title="Series",Second Chances S02E01
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=3&e=21
+#EXTINF:-1 tvg-name="Second Chances S02E02" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster53.jpg" group-title="Series",Second Chances S02E02
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=3&e=22
+#EXTINF:-1 tvg-name="Second Chances S02E03" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster53.jpg" group-title="Series",Second Chances S02E03
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=3&e=23
+#EXTINF:-1 tvg-name="Second Chances S02E04" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster53.jpg" group-title="Series",Second Chances S02E04
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=3&e=24
+#EXTINF:-1 tvg-name="Second Chances S02E05" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster53.jpg" group-title="Series",Second Chances S02E05
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=3&e=25
+#EXTINF:-1 tvg-name="Second Chances S02E06" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster53.jpg" group-title="Series",Second Chances S02E06
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=3&e=26
+#EXTINF:-1 tvg-name="Code Seven S01E01" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster54.jpg" group-title="Series",Code Seven S01E01
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=4&e=11
+#EXTINF:-1 tvg-name="Code Seven S01E02" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster54.jpg" group-title="Series",Code Seven S01E02
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=4&e=12
+#EXTINF:-1 tvg-name="Code Seven S01E03" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster54.jpg" group-title="Series",Code Seven S01E03
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=4&e=13
+#EXTINF:-1 tvg-name="Code Seven S01E04" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster54.jpg" group-title="Series",Code Seven S01E04
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=4&e=14
+#EXTINF:-1 tvg-name="Code Seven S01E05" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster54.jpg" group-title="Series",Code Seven S01E05
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=4&e=15
+#EXTINF:-1 tvg-name="Code Seven S01E06" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster54.jpg" group-title="Series",Code Seven S01E06
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=4&e=16
+#EXTINF:-1 tvg-name="Code Seven S02E01" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster54.jpg" group-title="Series",Code Seven S02E01
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=4&e=21
+#EXTINF:-1 tvg-name="Code Seven S02E02" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster54.jpg" group-title="Series",Code Seven S02E02
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=4&e=22
+#EXTINF:-1 tvg-name="Code Seven S02E03" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster54.jpg" group-title="Series",Code Seven S02E03
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=4&e=23
+#EXTINF:-1 tvg-name="Code Seven S02E04" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster54.jpg" group-title="Series",Code Seven S02E04
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=4&e=24
+#EXTINF:-1 tvg-name="Code Seven S02E05" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster54.jpg" group-title="Series",Code Seven S02E05
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=4&e=25
+#EXTINF:-1 tvg-name="Code Seven S02E06" tvg-logo="https://drmoontr.github.io/tivixa-privacy/demo/img/poster54.jpg" group-title="Series",Code Seven S02E06
+https://drmoontr.github.io/tivixa-privacy/demo/series/episode.mp4?s=4&e=26
