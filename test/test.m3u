@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 group-title="Test 50fps",1080p50 H264 MP2
+https://drmoontr.github.io/tivixa-privacy/test/p50_h264_mp2.ts
+#EXTINF:-1 group-title="Test 50fps",1080p50 H264 AAC
+https://drmoontr.github.io/tivixa-privacy/test/p50_h264_aac.ts
+#EXTINF:-1 group-title="Test 50fps",1080i50 H264 MP2
+https://drmoontr.github.io/tivixa-privacy/test/i50_h264_mp2.ts
+#EXTINF:-1 group-title="Test 50fps",1080p50 HEVC AC3
+https://drmoontr.github.io/tivixa-privacy/test/p50_hevc_ac3.ts
+#EXTINF:-1 group-title="Test 50fps",720p50 H264 AAC
+https://drmoontr.github.io/tivixa-privacy/test/p50_720_aac.ts
+#EXTINF:-1 group-title="Test 50fps",1080p50 HLS AAC
+https://drmoontr.github.io/tivixa-privacy/test/hls/p50.m3u8
+#EXTINF:-1 group-title="Test 50fps",1080p25 H264 MP2
+https://drmoontr.github.io/tivixa-privacy/test/p25_h264_mp2.ts
