@@ -1,0 +1,66 @@
+name: Test streams (50fps playback lab)
+
+# Oynatma ölçümü için yapay deneme yayınları (telifsiz testsrc2 deseni + sinüs ses).
+# Gerçek kanal/IPTV içeriği YOK. Çıktı: test/ klasörü + test/test.m3u (GitHub Pages'te yayınlanır).
+on:
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/test-streams.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: FFmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null && ffmpeg -hide_banner -encoders | grep -E "libx264|libx265|mp2|ac3|aac" | head
+      - name: Akışları üret
+        run: |
+          set -e
+          mkdir -p test && cd test
+          rm -f *.ts *.m3u8 *.m3u
+          D=15
+          SRC="-f lavfi -i testsrc2=size=1920x1080:rate=50 -f lavfi -i sine=frequency=880:sample_rate=48000 -t $D"
+          SRC720="-f lavfi -i testsrc2=size=1280x720:rate=50 -f lavfi -i sine=frequency=660:sample_rate=48000 -t $D"
+          X264="-c:v libx264 -preset veryfast -profile:v high -pix_fmt yuv420p -g 50 -b:v 3M -maxrate 3.5M -bufsize 6M"
+          # 1) 1080p50 H.264 + MP2 (tipik IPTV TS)
+          ffmpeg -y -hide_banner -loglevel error $SRC $X264 -level 4.2 -c:a mp2 -b:a 192k -f mpegts p50_h264_mp2.ts
+          # 2) 1080p50 H.264 + AAC
+          ffmpeg -y -hide_banner -loglevel error $SRC $X264 -level 4.2 -c:a aac -b:a 128k -f mpegts p50_h264_aac.ts
+          # 3) 1080i50 (geçmeli, 25 kare/50 alan) H.264 + MP2 — uydu/DVB kaynaklı kanallarda yaygın
+          ffmpeg -y -hide_banner -loglevel error $SRC -vf "tinterlace=interleave_top,fieldorder=tff" \
+            -c:v libx264 -preset veryfast -profile:v high -pix_fmt yuv420p -flags +ildct+ilme -x264opts tff=1 -g 25 -b:v 3M -maxrate 3.5M -bufsize 6M \
+            -c:a mp2 -b:a 192k -f mpegts i50_h264_mp2.ts
+          # 4) 1080p50 HEVC + AC3
+          ffmpeg -y -hide_banner -loglevel error $SRC -c:v libx265 -preset ultrafast -pix_fmt yuv420p -x265-params keyint=50:log-level=error -b:v 2.5M \
+            -c:a ac3 -b:a 192k -f mpegts p50_hevc_ac3.ts
+          # 5) 720p50 H.264 + AAC
+          ffmpeg -y -hide_banner -loglevel error $SRC720 -c:v libx264 -preset veryfast -profile:v main -pix_fmt yuv420p -g 50 -b:v 2M -c:a aac -b:a 128k -f mpegts p50_720_aac.ts
+          # 6) 1080p50 H.264 + AAC, HLS (m3u8)
+          mkdir -p hls && ffmpeg -y -hide_banner -loglevel error $SRC $X264 -level 4.2 -c:a aac -b:a 128k \
+            -f hls -hls_time 2 -hls_playlist_type vod -hls_segment_filename "hls/seg_%03d.ts" hls/p50.m3u8
+          # 7) 1080p25 H.264 + MP2 (karşılaştırma: 50 değil 25 kare)
+          ffmpeg -y -hide_banner -loglevel error -f lavfi -i testsrc2=size=1920x1080:rate=25 -f lavfi -i sine=frequency=440:sample_rate=48000 -t $D \
+            -c:v libx264 -preset veryfast -profile:v high -pix_fmt yuv420p -g 25 -b:v 3M -c:a mp2 -b:a 192k -f mpegts p25_h264_mp2.ts
+          B=https://drmoontr.github.io/tivixa-privacy/test
+          {
+            echo '#EXTM3U'
+            for x in "p50_h264_mp2.ts|1080p50 H264 MP2" "p50_h264_aac.ts|1080p50 H264 AAC" "i50_h264_mp2.ts|1080i50 H264 MP2" \
+                     "p50_hevc_ac3.ts|1080p50 HEVC AC3" "p50_720_aac.ts|720p50 H264 AAC" "hls/p50.m3u8|1080p50 HLS AAC" "p25_h264_mp2.ts|1080p25 H264 MP2"; do
+              f="${x%%|*}"; n="${x##*|}"
+              echo "#EXTINF:-1 group-title=\"Test 50fps\",$n"
+              echo "$B/$f"
+            done
+          } > test.m3u
+          for f in *.ts hls/p50.m3u8; do echo "== $f $(stat -c %s $f) bayt"; ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,field_order -of csv=p=0 "$f"; done
+          du -sh .
+      - name: Yayınla (GitHub Pages / main)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add test
+          git commit -m "Test akışları: 50fps oynatma ölçümü (yapay desen, telifsiz)" || echo "değişiklik yok"
+          git push
